@@ -31,7 +31,7 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@babel/core": "7.29.20",
+    "@babel/core": "7.29.21",
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "@react-native/jest-preset": "^0.88.2",
